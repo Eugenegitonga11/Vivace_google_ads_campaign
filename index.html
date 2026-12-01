@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>December Campaigns | Vivace Dermatology &amp; Wellness Center</title>
+<meta name="description" content="Vivace's festive season campaigns: Festive Glow-Up, Holiday Smooth & Sculpted and Your 2027 Reset. Parklands, Riverside and Nakuru.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* Vivace green theme. Swap these hex codes for the exact brand greens if they differ. */
+:root{
+  --green:#1f4a3b;      /* deep forest green: headings, footer */
+  --green-2:#2f6b55;    /* mid green: buttons, hovers */
+  --sage:#a9bfa6;       /* soft sage: dividers, chips */
+  --mist:#eef3ee;       /* pale green tint: alternate bands */
+  --cream:#f8f6f0;
+  --gold:#c9a45c;       /* underline accent */
+  --ink:#1d2622;
+  --muted:#5d6b64;
+  --line:#dfe6df;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+/* ---------- Header / hero ---------- */
+.hero{position:relative;min-height:440px;color:#fff;display:flex;flex-direction:column;
+  background:var(--green) url('https://www.vivace.co.ke/wp-content/uploads/2026/07/image-4.webp') center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;
+  background:linear-gradient(100deg,rgba(20,52,41,.92) 0%,rgba(31,74,59,.78) 45%,rgba(31,74,59,.35) 100%)}
+.nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;
+  padding:22px max(5vw,20px);gap:20px;flex-wrap:wrap}
+.nav img{height:54px;width:auto;background:#fff;border-radius:50%;padding:3px}
+.nav ul{list-style:none;display:flex;gap:26px;flex-wrap:wrap;font-size:14px;font-weight:500}
+.nav ul a{opacity:.9}.nav ul a:hover{opacity:1;color:var(--sage)}
+.hero-inner{position:relative;z-index:2;padding:40px max(5vw,20px) 70px;max-width:760px;margin-top:auto}
+.hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(44px,7vw,76px);line-height:1.02;margin-bottom:14px}
+.hero p{font-size:17px;max-width:560px;opacity:.92;font-weight:300}
+.hero .dates{display:inline-block;margin-top:22px;padding:8px 18px;border:1px solid rgba(255,255,255,.5);
+  border-radius:40px;font-size:13px;letter-spacing:.04em}
+
+/* ---------- Campaign rows ---------- */
+.campaigns{max-width:1140px;margin:0 auto;padding:30px max(5vw,20px) 40px}
+.row{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:70px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row.flip .num{order:-1}
+
+.num{font-family:'Jost',sans-serif;font-weight:900;font-size:clamp(170px,27vw,330px);line-height:.85;
+  letter-spacing:-.05em;text-align:center;color:var(--green);user-select:none}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .num{color:transparent;-webkit-background-clip:text;background-clip:text;
+    background-size:cover;background-position:center;background-color:var(--green)}
+}
+.n1{background-image:url('https://www.vivace.co.ke/wp-content/uploads/2026/07/glow-up.webp')}
+.n2{background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/11/motus-pro-deka-laser-hair-removal-vivace-kenya.jpg.jpeg')}
+.n3{background-image:url('https://www.vivace.co.ke/wp-content/uploads/2026/05/your-transformation.webp')}
+
+.copy .tag{display:inline-block;font-size:12px;font-weight:600;color:var(--green-2);background:var(--mist);
+  padding:5px 14px;border-radius:30px;margin-bottom:16px}
+.copy h2{font-family:'Jost',sans-serif;font-weight:600;font-size:clamp(30px,3.6vw,42px);line-height:1.1;color:var(--green)}
+.copy .rule{width:56px;height:3px;background:var(--gold);margin:18px 0 18px;border-radius:2px}
+.copy .lead{color:var(--muted);font-size:16px;max-width:470px}
+.copy h3{font-size:13px;font-weight:600;color:var(--green);margin:24px 0 10px}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{display:flex;align-items:center;gap:8px;padding:5px 14px 5px 5px;border:1px solid var(--line);
+  border-radius:40px;font-size:13.5px;background:#fff;transition:.2s}
+.chips a:hover{border-color:var(--green-2);background:var(--mist)}
+.chips span.th{width:30px;height:30px;border-radius:50%;background:var(--sage) center/cover no-repeat;flex:none}
+
+.pkgs{list-style:none;display:grid;gap:8px;max-width:470px}
+.pkgs li{position:relative;padding-left:22px;font-size:15px}
+.pkgs li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;
+  border:2px solid var(--green-2)}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--green);color:#fff;
+  padding:13px 26px;border-radius:40px;font-weight:500;font-size:15px;transition:.2s}
+.cta:hover{background:var(--green-2)}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* ---------- Gift strip & closing band ---------- */
+.gift{background:var(--mist);padding:60px max(5vw,20px)}
+.gift-in{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.gift-img{aspect-ratio:4/3;border-radius:0 160px 0 60px;background:var(--sage)
+  url('https://www.vivace.co.ke/wp-content/uploads/2026/07/treatment-day.webp') center/cover no-repeat}
+.gift h2{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,4.4vw,48px);color:var(--green);line-height:1.05}
+.gift p{color:var(--muted);margin-top:14px;max-width:480px}
+
+.closed{max-width:1140px;margin:0 auto;padding:46px max(5vw,20px);display:flex;flex-wrap:wrap;gap:14px 30px;
+  align-items:center;justify-content:space-between}
+.closed strong{color:var(--green);font-size:17px}
+.closed ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.closed li{padding:6px 14px;border-radius:30px;background:var(--cream);font-size:13.5px;border:1px solid var(--line)}
+
+/* ---------- Footer ---------- */
+footer{background:var(--green);color:#dfe9e2;padding:60px max(5vw,20px) 26px}
+.f-grid{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:36px}
+footer h4{color:#fff;font-size:15px;font-weight:600;margin-bottom:14px}
+footer p,footer li{font-size:14px;opacity:.85}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:#fff;opacity:1}
+.f-logo{height:58px;width:auto;background:#fff;border-radius:50%;padding:3px;margin-bottom:14px}
+.f-bottom{max-width:1140px;margin:40px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);
+  font-size:13px;opacity:.7;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+.wa-float{position:fixed;right:20px;bottom:20px;width:56px;height:56px;border-radius:50%;background:#25d366;
+  display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.2);z-index:50}
+
+/* ---------- Reveal ---------- */
+.js .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ---------- Responsive ---------- */
+@media (max-width:900px){
+  .f-grid{grid-template-columns:1fr 1fr}
+  .nav ul{display:none}
+}
+@media (max-width:760px){
+  .row,.gift-in{grid-template-columns:1fr;gap:20px;padding:50px 0}
+  .gift-in{padding:0}
+  .row .num,.row.flip .num{order:-1}
+  .num{font-size:clamp(150px,48vw,240px)}
+  .f-grid{grid-template-columns:1fr}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <a href="https://www.vivace.co.ke/"><img src="https://www.vivace.co.ke/wp-content/uploads/2026/10/cropped-Vivace-Logo-300-x-300-px.png" alt="Vivace Dermatology &amp; Wellness Center"></a>
+    <ul>
+      <li><a href="https://www.vivace.co.ke/">Home</a></li>
+      <li><a href="https://www.vivace.co.ke/treatments/">Treatments</a></li>
+      <li><a href="#campaigns">Festive Offers</a></li>
+      <li><a href="https://www.vivace.co.ke/before-and-after/">Our Results</a></li>
+      <li><a href="https://www.vivace.co.ke/contact-us/">Contact Us</a></li>
+    </ul>
+  </nav>
+  <div class="hero-inner">
+    <h1>Your Festive Season at Vivace</h1>
+    <p>Three campaigns for every stage of the season: glow for the parties, smooth and sculpted for the holidays, and a fresh start for 2027.</p>
+    <span class="dates">1 December 2026 – 31 January 2027 · Parklands · Riverside · Nakuru</span>
+  </div>
+</header>
+
+<main class="campaigns" id="campaigns">
+
+  <!-- 01 -->
+  <section class="row reveal">
+    <div class="copy">
+      <span class="tag">1 – 24 December</span>
+      <h2>Festive Glow-Up</h2>
+      <div class="rule"></div>
+      <p class="lead">Face and smile ready for office parties, December weddings and family photos. Treatments with little or no downtime, so you can glow the same week.</p>
+      <h3>Treatments included</h3>
+      <div class="chips">
+        <a href="https://www.vivace.co.ke/treatment/facial-treatments/"><span class="th" style="background-image:url('https://www.vivace.co.ke/wp-content/uploads/2026/07/glow-up.webp')"></span>HydraFacial</a>
+        <a href="https://www.vivace.co.ke/treatment/facial-treatments/"><span class="th" style="background-image:url('https://www.vivace.co.ke/wp-content/themes/vivace-cosmetics-and-laser-cinic-hello-elementor-child/assets/images/dpsynergistoffer.jpeg')"></span>DP Synergist facial</a>
+        <a href="https://www.vivace.co.ke/microneedling/"><span class="th" style="background-image:url('https://www.vivace.co.ke/wp-content/themes/vivace-cosmetics-and-laser-cinic-hello-elementor-child/assets/images/microneedlingoffer.jpeg')"></span>Microneedling</a>
+        <a href="https://www.vivace.co.ke/botulinum/"><span class="th" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/11/botox-skin-booster-treatment-vivace-kenya.jpeg')"></span>Anti-wrinkle &amp; skin boosters</a>
+        <a href="https://www.vivace.co.ke/fillers/"><span class="th" style="background-image:url('https://www.vivace.co.ke/wp-content/uploads/2026/05/anti-aging.webp')"></span>Dermal fillers</a>
+        <a href="https://www.vivace.co.ke/treatment/dental/"><span class="th" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/11/professional-teeth-whitening-vivace-riverside-kenya.jpeg')"></span>Teeth whitening</a>
+      </div>
+      <h3>Packages</h3>
+      <ul class="pkgs">
+        <li><strong>Party Prep</strong>: HydraFacial + teeth whitening</li>
+        <li><strong>Photo Ready</strong>: skin booster + facial</li>
+      </ul>
+      <a class="cta" href="https://wa.me/254742442877?text=Hi%20Vivace%2C%20I%27d%20like%20to%20book%20the%20Festive%20Glow-Up%20offer">Book my glow →</a>
+    </div>
+    <div class="num n1" aria-hidden="true">01</div>
+  </section>
+
+  <!-- 02 -->
+  <section class="row flip reveal">
+    <div class="copy">
+      <span class="tag">1 – 31 December</span>
+      <h2>Holiday Smooth &amp; Sculpted</h2>
+      <div class="rule"></div>
+      <p class="lead">Beach and swimsuit ready for the coast trip, with no razor. Start your laser hair removal course now and shape up for holiday outfits.</p>
+      <h3>Treatments included</h3>
+      <div class="chips">
+        <a href="https://www.vivace.co.ke/v-lase/"><span class="th" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/11/motus-pro-deka-laser-hair-removal-vivace-kenya.jpg.jpeg')"></span>V-Lase laser hair removal</a>
+        <a href="https://www.vivace.co.ke/treatment/v-shape/"><span class="th" style="background-image:url('https://www.vivace.co.ke/wp-content/themes/vivace-cosmetics-and-laser-cinic-hello-elementor-child/assets/images/V-shapeoffer.jpeg')"></span>V-Shape</a>
+        <a href="https://www.vivace.co.ke/treatment/body-sculpting/"><span class="th" style="background-image:url('https://www.vivace.co.ke/wp-content/uploads/2026/07/image-1.webp')"></span>Sculptix &amp; Wonder body shaping</a>
+      </div>
+      <h3>Packages</h3>
+      <ul class="pkgs">
+        <li><strong>Beach Ready</strong>: underarm + bikini V-Lase bundle</li>
+        <li><strong>Full Course</strong>: start your 6–8 sessions at the December price</li>
+        <li><strong>Sculpt &amp; Smooth</strong>: V-Shape + one V-Lase area</li>
+      </ul>
+      <a class="cta" href="https://wa.me/254742442877?text=Hi%20Vivace%2C%20I%27d%20like%20the%20Holiday%20Smooth%20%26%20Sculpted%20offer">Get holiday ready →</a>
+    </div>
+    <div class="num n2" aria-hidden="true">02</div>
+  </section>
+
+  <!-- 03 -->
+  <section class="row reveal">
+    <div class="copy">
+      <span class="tag">26 December – 31 January</span>
+      <h2>Your 2027 Reset</h2>
+      <div class="rule"></div>
+      <p class="lead">A new year and a new routine. Lock in the December price now and spread your sessions across January, with a small deposit or pay-per-session.</p>
+      <h3>Treatments included</h3>
+      <div class="chips">
+        <a href="https://www.vivace.co.ke/treatment/v-slender/"><span class="th" style="background-image:url('https://www.vivace.co.ke/wp-content/uploads/2026/07/image-3.webp')"></span>V-Slender weight management</a>
+        <a href="https://www.vivace.co.ke/treatments/acne-treatment"><span class="th" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/05/Lavington.webp')"></span>Acne, scars &amp; pigmentation</a>
+        <a href="https://www.vivace.co.ke/rf-microneedling/"><span class="th" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/11/RF-Microneedling-Treatment-at-Vivace.jpeg')"></span>RF microneedling</a>
+        <a href="https://www.vivace.co.ke/treatment/dermatology/"><span class="th" style="background-image:url('https://www.vivace.co.ke/wp-content/uploads/2026/07/image-2.webp')"></span>PRP &amp; dermatology</a>
+        <a href="https://www.vivace.co.ke/monalisa-touch/"><span class="th" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/11/monalisa-touch-fractional-co2-laser-vivace-nairobi.jpeg')"></span>MonaLisa Touch</a>
+      </div>
+      <h3>Packages</h3>
+      <ul class="pkgs">
+        <li><strong>Clear Skin 2027</strong>: acne &amp; pigmentation program</li>
+        <li><strong>New Shape</strong>: V-Slender + body sculpting</li>
+        <li><strong>Her Wellness</strong>: MonaLisa Touch course</li>
+      </ul>
+      <a class="cta" href="https://wa.me/254742442877?text=Hi%20Vivace%2C%20I%27d%20like%20to%20lock%20in%20the%20Your%202027%20Reset%20offer">Lock in my price →</a>
+      <p class="note">Every treatment starts with a free 15-minute consultation.</p>
+    </div>
+    <div class="num n3" aria-hidden="true">03</div>
+  </section>
+
+</main>
+
+<section class="gift">
+  <div class="gift-in reveal">
+    <div class="gift-img" role="img" aria-label="Treatment at Vivace"></div>
+    <div>
+      <h2>Gift Her Vivace</h2>
+      <p>Festive gift vouchers for partners, mothers, daughters and best friends. Buy in December and she can use it on any campaign treatment into the new year.</p>
+      <a class="cta" href="https://wa.me/254742442877?text=Hi%20Vivace%2C%20I%27d%20like%20to%20buy%20a%20gift%20voucher">Buy a voucher →</a>
+    </div>
+  </div>
+</section>
+
+<section class="closed reveal">
+  <strong>Festive closing days</strong>
+  <ul>
+    <li>12 Dec · Jamhuri Day</li>
+    <li>25 Dec · Christmas</li>
+    <li>26 Dec · Boxing Day</li>
+    <li>1 Jan · New Year</li>
+  </ul>
+</section>
+
+<footer>
+  <div class="f-grid">
+    <div>
+      <img class="f-logo" src="https://www.vivace.co.ke/wp-content/uploads/2026/10/cropped-Vivace-Logo-300-x-300-px.png" alt="Vivace">
+      <p>Vivace Dermatology &amp; Wellness Center. Doctor-led skin, body and wellness care in Nairobi and Nakuru.</p>
+    </div>
+    <div>
+      <h4>Campaigns</h4>
+      <ul>
+        <li><a href="#campaigns">Festive Glow-Up</a></li>
+        <li><a href="#campaigns">Holiday Smooth &amp; Sculpted</a></li>
+        <li><a href="#campaigns">Your 2027 Reset</a></li>
+        <li><a href="https://www.vivace.co.ke/treatments/">All treatments</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>WhatsApp: 0742 442 877</li>
+        <li>sales@vivace.co.ke</li>
+        <li><a href="https://www.vivace.co.ke/contact-us/">Contact us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Our clinics</h4>
+      <ul>
+        <li>Parklands · +254 798 766 666</li>
+        <li>Riverside · +254 116 766 666</li>
+        <li>Nakuru, Golden Life Mall · +254 118 766 666</li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <span>© 2026 Vivace Dermatology &amp; Wellness Center</span>
+    <span>Offers run 1 Dec 2026 – 31 Jan 2027. Terms apply.</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/254742442877" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
+</a>
+
+<script>
+{
+  const els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); }
+  else {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.15 });
+    els.forEach(e => io.observe(e));
+  }
+}
+</script>
+</body>
+</html>
